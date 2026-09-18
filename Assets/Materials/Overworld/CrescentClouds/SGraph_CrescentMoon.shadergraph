@@ -1,4 +1,416 @@
-{"m_SGVersion": 3, "m_Type": "UnityEditor.ShaderGraph.GraphData", "m_ObjectId": "273b4ad148884fa690fbd9ba563047ca", "m_Properties": [{"m_Id": "ec729137d28b4a69bea114869e8c8359"}, {"m_Id": "def3f1bcbc4c4bd3b08f7b5bc2b63d7a"}, {"m_Id": "985df798e6bc461fb196a41877aa362c"}, {"m_Id": "6d9fcd11d7f94dd0b07ec7c563481b71"}, {"m_Id": "900932a93ed34166b971af63d8e47977"}], "m_Keywords": [], "m_Dropdowns": [], "m_CategoryData": [{"m_Id": "dfe13fcb4db14918a4ab64912a5378e7"}], "m_Nodes": [{"m_Id": "feb4e7a064b84f65ae9f9c7c02eaad09"}, {"m_Id": "6e14150fee794430b67c403aec914f00"}, {"m_Id": "de0f07496f844b07b5430e2b42ec1e27"}, {"m_Id": "3a279a0b11be41d4bd28d4468435eab7"}, {"m_Id": "1065268659e94408b3e9f670e02320c9"}, {"m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"}, {"m_Id": "5a4186cafbc14f3ba5493977fbafccbf"}, {"m_Id": "0ffd2628d36846d49952e66b83216477"}, {"m_Id": "c99b5be11bee4565b449b25f5b0ea93b"}, {"m_Id": "b826da71edee485185503256b37aa519"}, {"m_Id": "2dc4ab750e52438696d8977ee235edb0"}, {"m_Id": "0b087087393041b5a9ae48ad9bf0a11f"}, {"m_Id": "d68ffe1665154faf9b7bf7d8e63b209f"}, {"m_Id": "2a6e54e55db24317a9887fc3aa30400a"}, {"m_Id": "caff9fbd8fbf47e39d80ab1603137447"}, {"m_Id": "d18a25ee0f65451e95e901c1fd387dff"}, {"m_Id": "c90440f8695a4b72aabfd4948292d7fe"}, {"m_Id": "615bc17fefc441369f690dd809d6f522"}, {"m_Id": "0cf6df82c9f6400295c3734d84a9acac"}, {"m_Id": "3e229d7eb0654f0bb3ab362a963bd41e"}, {"m_Id": "737b659cbf6846feb7dfa8e1d742b668"}, {"m_Id": "3849ddb8539849fa926d5d2539e1c02d"}, {"m_Id": "8adcee273d494cc88170322be96f94d5"}, {"m_Id": "ada7a9819c534918b43bf05892ac34ff"}, {"m_Id": "0525b2fb019748bba4c29d1cca4d6668"}], "m_GroupDatas": [], "m_StickyNoteDatas": [], "m_Edges": [{"m_OutputSlot": {"m_Node": {"m_Id": "0cf6df82c9f6400295c3734d84a9acac"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "615bc17fefc441369f690dd809d6f522"}, "m_SlotId": 1}}, {"m_OutputSlot": {"m_Node": {"m_Id": "0ffd2628d36846d49952e66b83216477"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"}, "m_SlotId": 1}}, {"m_OutputSlot": {"m_Node": {"m_Id": "2dc4ab750e52438696d8977ee235edb0"}, "m_SlotId": 2}, "m_InputSlot": {"m_Node": {"m_Id": "615bc17fefc441369f690dd809d6f522"}, "m_SlotId": 2}}, {"m_OutputSlot": {"m_Node": {"m_Id": "3e229d7eb0654f0bb3ab362a963bd41e"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "2dc4ab750e52438696d8977ee235edb0"}, "m_SlotId": 1}}, {"m_OutputSlot": {"m_Node": {"m_Id": "5a4186cafbc14f3ba5493977fbafccbf"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"}, "m_SlotId": 2}, "m_InputSlot": {"m_Node": {"m_Id": "615bc17fefc441369f690dd809d6f522"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "b826da71edee485185503256b37aa519"}, "m_SlotId": 1}, "m_InputSlot": {"m_Node": {"m_Id": "2dc4ab750e52438696d8977ee235edb0"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "c99b5be11bee4565b449b25f5b0ea93b"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "b826da71edee485185503256b37aa519"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "737b659cbf6846feb7dfa8e1d742b668"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "8adcee273d494cc88170322be96f94d5"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "3849ddb8539849fa926d5d2539e1c02d"}, "m_SlotId": 3}, "m_InputSlot": {"m_Node": {"m_Id": "8adcee273d494cc88170322be96f94d5"}, "m_SlotId": 2}}, {"m_OutputSlot": {"m_Node": {"m_Id": "8adcee273d494cc88170322be96f94d5"}, "m_SlotId": 3}, "m_InputSlot": {"m_Node": {"m_Id": "ada7a9819c534918b43bf05892ac34ff"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "8adcee273d494cc88170322be96f94d5"}, "m_SlotId": 3}, "m_InputSlot": {"m_Node": {"m_Id": "0525b2fb019748bba4c29d1cca4d6668"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "144fb0708b4d44bd873ed2890f2eab70"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "3849ddb8539849fa926d5d2539e1c02d"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "feb4e7a064b84f65ae9f9c7c02eaad09"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "ada7a9819c534918b43bf05892ac34ff"}, "m_SlotId": 1}}, {"m_OutputSlot": {"m_Node": {"m_Id": "feb4e7a064b84f65ae9f9c7c02eaad09"}, "m_SlotId": 0}, "m_InputSlot": {"m_Node": {"m_Id": "0525b2fb019748bba4c29d1cca4d6668"}, "m_SlotId": 1}}, {"m_OutputSlot": {"m_Node": {"m_Id": "ada7a9819c534918b43bf05892ac34ff"}, "m_SlotId": 2}, "m_InputSlot": {"m_Node": {"m_Id": "1065268659e94408b3e9f670e02320c9"}, "m_SlotId": 0}}, {"m_OutputSlot": {"m_Node": {"m_Id": "0525b2fb019748bba4c29d1cca4d6668"}, "m_SlotId": 2}, "m_InputSlot": {"m_Node": {"m_Id": "2a6e54e55db24317a9887fc3aa30400a"}, "m_SlotId": 0}}], "m_VertexContext": {"m_Position": {"x": 435.4285583496094, "y": 29.71431541442871}, "m_Blocks": [{"m_Id": "6e14150fee794430b67c403aec914f00"}, {"m_Id": "de0f07496f844b07b5430e2b42ec1e27"}, {"m_Id": "3a279a0b11be41d4bd28d4468435eab7"}]}, "m_FragmentContext": {"m_Position": {"x": 428.0000305175781, "y": 295.4285888671875}, "m_Blocks": [{"m_Id": "1065268659e94408b3e9f670e02320c9"}, {"m_Id": "0b087087393041b5a9ae48ad9bf0a11f"}, {"m_Id": "d68ffe1665154faf9b7bf7d8e63b209f"}, {"m_Id": "2a6e54e55db24317a9887fc3aa30400a"}, {"m_Id": "caff9fbd8fbf47e39d80ab1603137447"}, {"m_Id": "d18a25ee0f65451e95e901c1fd387dff"}, {"m_Id": "c90440f8695a4b72aabfd4948292d7fe"}]}, "m_PreviewData": {"serializedMesh": {"m_SerializedMesh": "{\"mesh\":{\"fileID\":10210,\"guid\":\"0000000000000000e000000000000000\",\"type\":0}}", "m_Guid": ""}, "preventRotation": false}, "m_Path": "Shader Graphs", "m_GraphPrecision": 1, "m_PreviewMode": 2, "m_OutputNode": {"m_Id": ""}, "m_SubDatas": [], "m_ActiveTargets": [{"m_Id": "a87726501bde4dd5962141f028c4003e"}]}
+{
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.GraphData",
+    "m_ObjectId": "273b4ad148884fa690fbd9ba563047ca",
+    "m_Properties": [
+        {
+            "m_Id": "ec729137d28b4a69bea114869e8c8359"
+        },
+        {
+            "m_Id": "def3f1bcbc4c4bd3b08f7b5bc2b63d7a"
+        },
+        {
+            "m_Id": "985df798e6bc461fb196a41877aa362c"
+        },
+        {
+            "m_Id": "6d9fcd11d7f94dd0b07ec7c563481b71"
+        },
+        {
+            "m_Id": "900932a93ed34166b971af63d8e47977"
+        }
+    ],
+    "m_Keywords": [],
+    "m_Dropdowns": [],
+    "m_CategoryData": [
+        {
+            "m_Id": "dfe13fcb4db14918a4ab64912a5378e7"
+        }
+    ],
+    "m_Nodes": [
+        {
+            "m_Id": "feb4e7a064b84f65ae9f9c7c02eaad09"
+        },
+        {
+            "m_Id": "6e14150fee794430b67c403aec914f00"
+        },
+        {
+            "m_Id": "de0f07496f844b07b5430e2b42ec1e27"
+        },
+        {
+            "m_Id": "3a279a0b11be41d4bd28d4468435eab7"
+        },
+        {
+            "m_Id": "1065268659e94408b3e9f670e02320c9"
+        },
+        {
+            "m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"
+        },
+        {
+            "m_Id": "5a4186cafbc14f3ba5493977fbafccbf"
+        },
+        {
+            "m_Id": "0ffd2628d36846d49952e66b83216477"
+        },
+        {
+            "m_Id": "c99b5be11bee4565b449b25f5b0ea93b"
+        },
+        {
+            "m_Id": "b826da71edee485185503256b37aa519"
+        },
+        {
+            "m_Id": "2dc4ab750e52438696d8977ee235edb0"
+        },
+        {
+            "m_Id": "0b087087393041b5a9ae48ad9bf0a11f"
+        },
+        {
+            "m_Id": "d68ffe1665154faf9b7bf7d8e63b209f"
+        },
+        {
+            "m_Id": "2a6e54e55db24317a9887fc3aa30400a"
+        },
+        {
+            "m_Id": "caff9fbd8fbf47e39d80ab1603137447"
+        },
+        {
+            "m_Id": "d18a25ee0f65451e95e901c1fd387dff"
+        },
+        {
+            "m_Id": "c90440f8695a4b72aabfd4948292d7fe"
+        },
+        {
+            "m_Id": "615bc17fefc441369f690dd809d6f522"
+        },
+        {
+            "m_Id": "0cf6df82c9f6400295c3734d84a9acac"
+        },
+        {
+            "m_Id": "3e229d7eb0654f0bb3ab362a963bd41e"
+        },
+        {
+            "m_Id": "737b659cbf6846feb7dfa8e1d742b668"
+        },
+        {
+            "m_Id": "3849ddb8539849fa926d5d2539e1c02d"
+        },
+        {
+            "m_Id": "8adcee273d494cc88170322be96f94d5"
+        },
+        {
+            "m_Id": "ada7a9819c534918b43bf05892ac34ff"
+        },
+        {
+            "m_Id": "0525b2fb019748bba4c29d1cca4d6668"
+        }
+    ],
+    "m_GroupDatas": [],
+    "m_StickyNoteDatas": [],
+    "m_Edges": [
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "0cf6df82c9f6400295c3734d84a9acac"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "615bc17fefc441369f690dd809d6f522"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "0ffd2628d36846d49952e66b83216477"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "2dc4ab750e52438696d8977ee235edb0"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "615bc17fefc441369f690dd809d6f522"
+                },
+                "m_SlotId": 2
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "3e229d7eb0654f0bb3ab362a963bd41e"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "2dc4ab750e52438696d8977ee235edb0"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "5a4186cafbc14f3ba5493977fbafccbf"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "ac497f8ef47a473da4c7b54a3a1e3dc8"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "615bc17fefc441369f690dd809d6f522"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "b826da71edee485185503256b37aa519"
+                },
+                "m_SlotId": 1
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "2dc4ab750e52438696d8977ee235edb0"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "c99b5be11bee4565b449b25f5b0ea93b"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "b826da71edee485185503256b37aa519"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "737b659cbf6846feb7dfa8e1d742b668"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8adcee273d494cc88170322be96f94d5"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "3849ddb8539849fa926d5d2539e1c02d"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8adcee273d494cc88170322be96f94d5"
+                },
+                "m_SlotId": 2
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "8adcee273d494cc88170322be96f94d5"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "ada7a9819c534918b43bf05892ac34ff"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "8adcee273d494cc88170322be96f94d5"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "0525b2fb019748bba4c29d1cca4d6668"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "144fb0708b4d44bd873ed2890f2eab70"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "3849ddb8539849fa926d5d2539e1c02d"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "feb4e7a064b84f65ae9f9c7c02eaad09"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "ada7a9819c534918b43bf05892ac34ff"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "feb4e7a064b84f65ae9f9c7c02eaad09"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "0525b2fb019748bba4c29d1cca4d6668"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "8adcee273d494cc88170322be96f94d5"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "1065268659e94408b3e9f670e02320c9"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "8adcee273d494cc88170322be96f94d5"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "2a6e54e55db24317a9887fc3aa30400a"
+                },
+                "m_SlotId": 0
+            }
+        }
+    ],
+    "m_VertexContext": {
+        "m_Position": {
+            "x": 435.4285583496094,
+            "y": 29.71431541442871
+        },
+        "m_Blocks": [
+            {
+                "m_Id": "6e14150fee794430b67c403aec914f00"
+            },
+            {
+                "m_Id": "de0f07496f844b07b5430e2b42ec1e27"
+            },
+            {
+                "m_Id": "3a279a0b11be41d4bd28d4468435eab7"
+            }
+        ]
+    },
+    "m_FragmentContext": {
+        "m_Position": {
+            "x": 428.0000305175781,
+            "y": 295.4285888671875
+        },
+        "m_Blocks": [
+            {
+                "m_Id": "1065268659e94408b3e9f670e02320c9"
+            },
+            {
+                "m_Id": "0b087087393041b5a9ae48ad9bf0a11f"
+            },
+            {
+                "m_Id": "d68ffe1665154faf9b7bf7d8e63b209f"
+            },
+            {
+                "m_Id": "2a6e54e55db24317a9887fc3aa30400a"
+            },
+            {
+                "m_Id": "caff9fbd8fbf47e39d80ab1603137447"
+            },
+            {
+                "m_Id": "d18a25ee0f65451e95e901c1fd387dff"
+            },
+            {
+                "m_Id": "c90440f8695a4b72aabfd4948292d7fe"
+            }
+        ]
+    },
+    "m_PreviewData": {
+        "serializedMesh": {
+            "m_SerializedMesh": "{\"mesh\":{\"fileID\":10210,\"guid\":\"0000000000000000e000000000000000\",\"type\":0}}",
+            "m_Guid": ""
+        },
+        "preventRotation": false
+    },
+    "m_Path": "Shader Graphs",
+    "m_GraphPrecision": 1,
+    "m_PreviewMode": 2,
+    "m_OutputNode": {
+        "m_Id": ""
+    },
+    "m_SubDatas": [],
+    "m_ActiveTargets": [
+        {
+            "m_Id": "a87726501bde4dd5962141f028c4003e"
+        }
+    ]
+}
 
 {
     "m_SGVersion": 0,
@@ -2512,3 +2924,4 @@
 {"m_SGVersion": 1, "m_Type": "UnityEditor.ShaderGraph.ColorNode", "m_ObjectId": "feb4e7a064b84f65ae9f9c7c02eaad09", "m_Group": {"m_Id": ""}, "m_Name": "White", "m_DrawState": {"m_Expanded": true, "m_Position": {"serializedVersion": "2", "x": -400.0, "y": 100.0, "width": 209.142822265625, "height": 126.85711669921875}}, "m_Slots": [{"m_Id": "da8ed3e03b2a48529350956f91f05ff8"}], "synonyms": ["rgba"], "m_Precision": 0, "m_PreviewExpanded": true, "m_DismissedVersion": 0, "m_PreviewMode": 0, "m_CustomColors": {"m_SerializableColors": []}, "m_Color": {"color": {"r": 1.0, "g": 1.0, "b": 1.0, "a": 1.0}, "mode": 0}}
 
 {"m_SGVersion": 0, "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot", "m_ObjectId": "da8ed3e03b2a48529350956f91f05ff8", "m_Id": 0, "m_DisplayName": "Out", "m_SlotType": 1, "m_Hidden": false, "m_ShaderOutputName": "Out", "m_StageCapability": 3, "m_Value": {"x": 1.0, "y": 1.0, "z": 1.0, "w": 1.0}, "m_DefaultValue": {"x": 1.0, "y": 1.0, "z": 1.0, "w": 1.0}, "m_Labels": []}
+
