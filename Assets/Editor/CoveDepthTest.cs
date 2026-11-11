@@ -74,7 +74,7 @@ public static class CoveDepthTest
             {
                 mr.sharedMaterial = deepMat;
                 mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
-                mr.receiveShadow = false;
+                mr.receiveShadows = false;
             }
             mirrored++;
         }
