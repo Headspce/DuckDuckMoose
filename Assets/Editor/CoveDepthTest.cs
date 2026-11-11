@@ -238,15 +238,21 @@ public static class CoveDepthTest
         // the board - is the fix.
 
         // --- The deep water box: translucent volume under the board ---
-        float boxTop = waterY + 0.02f;
+        // v3: top tucks below the tilted plate's front rim (~waterY - 1.4)
+        // instead of slicing across the board's face, and the material
+        // renders BACK faces only - a closed transparent cube double/triple
+        // tints along a ray and went nearly opaque-dark in v2. One tint
+        // layer over the (opaque, first-drawn) mirrored rock reads as a
+        // water volume with the dark rock inside it.
+        float boxTop = waterY - 1.4f;
         float boxBottom = Mathf.Min(mirrorMinY, waterY - 2.2f) - 0.45f;
         var boxMat = new Material(Shader.Find("Universal Render Pipeline/Lit"));
         boxMat.name = "TEST_DeepWaterBox";
-        boxMat.SetColor("_BaseColor", new Color(0.13f, 0.50f, 0.60f, 0.35f));
+        boxMat.SetColor("_BaseColor", new Color(0.30f, 0.70f, 0.80f, 0.22f));
         if (boxMat.HasProperty("_Surface")) boxMat.SetFloat("_Surface", 1f); // transparent
         if (boxMat.HasProperty("_Blend")) boxMat.SetFloat("_Blend", 0f);     // alpha blend
         if (boxMat.HasProperty("_ZWrite")) boxMat.SetFloat("_ZWrite", 0f);
-        if (boxMat.HasProperty("_Cull")) boxMat.SetFloat("_Cull", 0f);       // double-sided
+        if (boxMat.HasProperty("_Cull")) boxMat.SetFloat("_Cull", 2f);       // back faces only: single tint layer
         if (boxMat.HasProperty("_Smoothness")) boxMat.SetFloat("_Smoothness", 0.65f);
         boxMat.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");
         boxMat.renderQueue = 3000;
