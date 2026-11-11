@@ -100,7 +100,7 @@ jobs:
           xvfb-run -a "$EDITOR_BIN" \
             -quit -batchmode \
             -projectPath "${{ github.workspace }}" \
-            -executeMethod CoveDepthTest.Capture \
+            -executeMethod CoveDepthTest.CaptureDeepBox \
             -logFile Builds/Logs/Screenshot.log || echo "screenshot run exited non-zero"
 
       - name: Upload screenshot
