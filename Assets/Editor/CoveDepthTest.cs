@@ -125,10 +125,10 @@ public static class CoveDepthTest
     /// ROUND 2 (Tyler approved the "deep water box" version): same mirror as
     /// Capture(), plus the Cozy Cove board gets a real water volume. In the
     /// unsaved test scene only:
-    ///  1. The solid base slab (base_cozyCove) is lifted so its underside sits
-    ///     AT the waterline - the sand top does not move, but the opaque block
-    ///     no longer fills the space below the surface.
-    ///  2. A translucent teal box (the "deep water box") fills that space:
+    ///  1. The base slab is left completely untouched (it is a thin plate
+    ///     tilted steeply toward the camera; v1's attempt to reshape it
+    ///     hoisted it into a black tower - reverted).
+    ///  2. A translucent teal box (the "deep water box") hangs below it:
     ///     the slab's footprint, from the waterline down past the mirrored
     ///     rock's lowest point, so the dark mirrored rock reads through its
     ///     front face like a cutaway aquarium.
@@ -229,24 +229,13 @@ public static class CoveDepthTest
         Bounds slabBounds = slab.bounds;
         Debug.Log("CoveDepthDeepBox: slab = " + slab.gameObject.name + " bounds = " + slabBounds);
 
-        // --- Lift the slab's underside to the waterline (test scene only) ---
-        float plateBottom = waterY + 0.01f;
-        float newH = slabBounds.max.y - plateBottom;
-        if (newH > 0.05f && slabBounds.size.y > 0.001f)
-        {
-            float f = newH / slabBounds.size.y;
-            var st = slab.transform;
-            Vector3 ls = st.localScale;
-            st.localScale = new Vector3(ls.x, ls.y * f, ls.z);
-            float newCenterY = plateBottom + newH / 2f;
-            Vector3 wp = st.position;
-            st.position = new Vector3(wp.x, wp.y + (newCenterY - slabBounds.center.y), wp.z);
-            Debug.Log("CoveDepthDeepBox: slab lifted, new bounds = " + slab.bounds);
-        }
-        else
-        {
-            Debug.Log("CoveDepthDeepBox: slab already at/above waterline, no lift needed.");
-        }
+        // NOTE: the slab is NOT touched. base_cozyCove is already a thin
+        // plate in local space (8 x 1.83 x 8) tilted steeply toward the
+        // camera; its large world-Y extent is the tilt, not thickness.
+        // Round 2 v1 scaled/shifted it and hoisted it into a black tower.
+        // The mirror is occluded by the plate's lower portion, so the deep
+        // box alone - built around the mirror's real volume, hanging below
+        // the board - is the fix.
 
         // --- The deep water box: translucent volume under the board ---
         float boxTop = waterY + 0.02f;
@@ -272,7 +261,7 @@ public static class CoveDepthTest
         boxRenderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
         boxRenderer.receiveShadows = false;
         Object.DestroyImmediate(box.GetComponent<Collider>());
-        Debug.Log("CoveDepthDeepBox: water box center = " + box.transform.position + " scale = " + box.transform.localScale);
+        Debug.Log("CoveDepthDeepBox: water box center = " + box.transform.position + " scale = " + box.transform.localScale + " top = " + boxTop);
 
         // --- Deep-fade disc just above the box floor ---
         Bounds coveBounds = renderers.Length > 0 ? renderers[0].bounds : new Bounds(cove.transform.position, Vector3.one);
