@@ -121,9 +121,10 @@ jobs:
           else
             git commit -m "Cozy Cove deep water: permanent in-scene effect (applied by CI)
 
-          CoveDepthApply baked the mirrored cove, clear deep-water box and
-          fade disc into Overworld.unity under CoveDepth_Underwater, with
-          materials in Assets/Materials/CoveDepth/."
+          CoveDepthApply baked the mirrored cove, deep-water box (clear
+          front face, opaque sides/back/top/bottom) and fade disc into
+          Overworld.unity under CoveDepth_Underwater, with materials and
+          the box mesh in Assets/Materials/CoveDepth/."
             git push origin HEAD:cove-depth-final
           fi
 
