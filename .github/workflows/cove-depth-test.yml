@@ -101,6 +101,23 @@ jobs:
           echo "bin=$EDITOR_BIN" >> "$GITHUB_OUTPUT"
           mkdir -p Builds/Logs
 
+      - name: Ensure libxml2.so.2 (Unity editor needs it; newer runner images dropped it)
+        run: |
+          if ldconfig -p | grep -q 'libxml2\.so\.2'; then
+            echo "libxml2.so.2 present - nothing to do."
+            exit 0
+          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxml2 || true
+          if ! ldconfig -p | grep -q 'libxml2\.so\.2'; then
+            echo "Current release ships no libxml2.so.2 - pulling the Ubuntu 24.04 (noble) package."
+            echo "deb http://azure.archive.ubuntu.com/ubuntu noble main" | sudo tee /etc/apt/sources.list.d/noble-libxml2.list > /dev/null
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq -t noble libxml2
+          fi
+          ldconfig -p | grep 'libxml2\.so\.2'
+          ldd "${{ steps.editor.outputs.bin }}" | grep 'not found' || echo "Unity editor: no missing libraries."
+
       - name: Apply cove depth effect (saves the scene)
         run: |
           xvfb-run -a "${{ steps.editor.outputs.bin }}" \
