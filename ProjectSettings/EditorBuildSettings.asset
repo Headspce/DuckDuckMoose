@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/DuckDuckMoose/Scenes/MeteorMountains_2.unity
+    guid: dedc95cad240342b792bacd36c54e83f
+  - enabled: 1
     path: Assets/DuckDuckMoose/Scenes/House.unity
     guid: 2dfe91d234394e09b1bf3a00e6425eda
   - enabled: 1
@@ -29,9 +32,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/DuckDuckMoose/Scenes/MeteorMountains_1.unity
     guid: 1a2dae890bc45170097c3f736cb087a9
-  - enabled: 1
-    path: Assets/DuckDuckMoose/Scenes/MeteorMountains_2.unity
-    guid: dedc95cad240342b792bacd36c54e83f
   - enabled: 1
     path: Assets/DuckDuckMoose/Scenes/CrescentClouds_1.unity
     guid: 7f45396c79a5a40be39f6ce29e261f12
