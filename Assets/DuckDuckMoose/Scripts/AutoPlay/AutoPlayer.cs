@@ -124,7 +124,7 @@ namespace DuckDuckMoose
             foreach (int i in steps)
             {
                 yield return 0;
-                Now += Mathf.Min(Time.deltaTime, 0.05f);
+                Now += Mathf.Min(Time.deltaTime, 0.25f);
             }
         }
     }

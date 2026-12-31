@@ -81,7 +81,7 @@ namespace DuckDuckMoose
         public static void Tick(MonoBehaviour scene, Camera view)
         {
             if (!Available) return;
-            float dt = Mathf.Min(Time.deltaTime, 0.05f);
+            float dt = Mathf.Min(Time.deltaTime, 0.25f);
             if (scene != level)
             {
                 level = scene;
