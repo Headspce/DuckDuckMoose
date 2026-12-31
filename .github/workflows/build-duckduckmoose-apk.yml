@@ -61,11 +61,29 @@ jobs:
           printf '#!/bin/bash\nxvfb-run --auto-servernum /opt/unityhub/unityhub "$@" 2>/dev/null' | sudo tee /usr/bin/unity-hub > /dev/null
           sudo chmod 777 /usr/bin/unity-hub
 
-      - name: Setup Unity (version from ProjectSettings/ProjectVersion.txt, + Android modules)
+      - name: Setup Unity (version from ProjectSettings/ProjectVersion.txt)
+        # NOTE: no `build-targets: Android` here — unity-setup v3's Android SDK
+        # check reads ProjectSettings/ProjectSettings.asset, which this repo
+        # deliberately does not carry (Unity regenerates it on import), and the
+        # step dies with ENOENT. Install the Android module manually instead.
         uses: buildalon/unity-setup@v3
         with:
-          build-targets: Android
           cache-installation: true
+
+      - name: Install Android module (SDK/NDK for IL2CPP)
+        run: |
+          set -e
+          UNITY_CLI=""
+          for cand in /opt/hostedtoolcache/unity-cli/*/x64/unity; do
+            if [ -x "$cand" ]; then UNITY_CLI="$cand"; break; fi
+          done
+          if [ -z "$UNITY_CLI" ]; then
+            UNITY_CLI="$(find /opt/hostedtoolcache -name unity -type f -path '*unity-cli*' 2>/dev/null | head -1)"
+          fi
+          echo "unity-cli: $UNITY_CLI"
+          test -x "$UNITY_CLI"
+          "$UNITY_CLI" install-modules --editor-version 6000.3.0f1 --architecture x86_64 --module android --child-modules --accept-eula --yes
+          ls "$HOME/Unity/Hub/Editor/6000.3.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/" || true
 
       - name: Activate Unity license (Personal)
         uses: buildalon/activate-unity-license@v3
