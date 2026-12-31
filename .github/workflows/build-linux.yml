@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Pre-install Unity Hub (works around Buildalon hub-path bug)
-        # buildalon/unity-setup@v2 bundles unity-cli 2.x, which expects the Hub
+        # buildalon/unity-setup@v3 bundles unity-cli 2.x, which expects the Hub
         # at the legacy path /opt/unityhub — but Hub 3.20+ installs to
         # /usr/lib/unityhub, so its setup step fails. Install the Hub ourselves
         # first and bridge the legacy path with a symlink.
@@ -60,12 +60,12 @@ jobs:
           sudo chmod 777 /usr/bin/unity-hub
 
       - name: Setup Unity (version from ProjectSettings/ProjectVersion.txt)
-        uses: buildalon/unity-setup@v2
+        uses: buildalon/unity-setup@v3
         with:
           cache-installation: true
 
       - name: Activate Unity license (Personal)
-        uses: buildalon/activate-unity-license@v2
+        uses: buildalon/activate-unity-license@v3
         with:
           license: personal
           username: ${{ secrets.UNITY_USERNAME }}
