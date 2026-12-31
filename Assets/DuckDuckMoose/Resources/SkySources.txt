@@ -1,0 +1,21 @@
+The skies, rock, sand, steel, water and drifting cloud on the level select screen are made from these Pexels photos.
+The Pexels licence (pexels.com/license) allows changing them and using them in products, and asks for no credit.
+Don't sell or share the photos themselves unchanged.
+
+SkyCove        pexels.com/photo/38351373   Sarowar Hussain
+SkyDesert      pexels.com/photo/15273872   Magda Ehlers
+SkyMountains   pexels.com/photo/13258030   Connor Scott McManus
+SkyGrasslands  pexels.com/photo/31904923 and 31904921   alispective
+SkyCrescent    pexels.com/photo/38351373   Sarowar Hussain
+CloudPuffs     pexels.com/photo/38351373   Sarowar Hussain
+CliffPhoto     pexels.com/photo/19786610
+
+Each was cropped and recoloured, and the skies and the cliff loop. The stars over SkyMountains and SkyCrescent are drawn on.
+
+SketchLetters is drawn from the font Shantell Sans, copyright 2022 The Shantell Sans Project Authors
+(github.com/arrowtype/shantell-sans). It is under the SIL Open Font License, which allows using it in games.
+RockPhoto      pexels.com/photo/18110483
+SandPhoto      pexels.com/photo/34115439
+SteelPhoto     pexels.com/photo/27901403
+WaterPhoto     pexels.com/photo/8278194
+FoamPhoto      pexels.com/photo/1856183

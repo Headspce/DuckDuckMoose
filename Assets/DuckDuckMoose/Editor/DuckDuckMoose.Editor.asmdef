@@ -1,0 +1,8 @@
+{
+    "name": "DuckDuckMoose.Editor",
+    "rootNamespace": "",
+    "references": ["DuckDuckMoose"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "autoReferenced": true
+}
